@@ -10,7 +10,7 @@ print("✅ Packages imported successfully!")
 
 # Test environment variable
 api_key = os.environ.get("API_KEY", "not-set")
-print(f"✅ API_KEY: {api_key}")
+print(f"✅ API_KEY configured: {api_key != 'not-set'}")
 
 # Test requests
 response = requests.get("https://api.github.com")
